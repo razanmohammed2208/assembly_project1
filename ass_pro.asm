@@ -6,7 +6,7 @@
     msg3 db 13,10,"player 1 :Enter choice (H=Rock, P=Paper, S=Scissors): $"
     msg4 db 13,10,"player 2 :Enter choice (H=Rock, P=Paper, S=Scissors): $"
     winner_msg db 13,10,"Winner is: $"
-    msg_tie db 13,10,"It's a TIE!$" ; ????? ???????
+    msg_tie db 13,10,"It's a TIE!$" 
     pname1 db 20 dup(0)
     pname2 db 20 dup(0)
     choice1 db 0
@@ -148,3 +148,4 @@ GetChar proc
 GetChar endp
 
 end start
+
